@@ -1,0 +1,198 @@
+:root {
+  --bg: #0b1220;
+  --card: #121a2b;
+  --muted: #9fb0d0;
+  --text: #e6ecff;
+  --accent: #5b8cff;
+  --accent-2: #2bd4bd;
+  --border: #223052;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: linear-gradient(180deg, #0b1220 0%, #0e1627 100%);
+  color: var(--text);
+}
+
+.container {
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.site-header {
+  padding: 28px 0 12px;
+}
+.site-header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+.subtitle {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+
+.chat-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  margin: 18px auto 42px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.chat-window {
+  height: 56vh;
+  min-height: 360px;
+  overflow-y: auto;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.02);
+}
+
+.msg { display: flex; gap: 10px; margin: 10px 0; }
+.msg .bubble {
+  padding: 10px 12px;
+  border-radius: 12px;
+  max-width: 80%;
+  line-height: 1.35;
+}
+.user .bubble {
+  margin-left: auto;
+  background: linear-gradient(135deg, var(--accent), #7aa5ff);
+  color: white;
+}
+.bot .bubble {
+  background: #0f1a2f;
+  border: 1px solid var(--border);
+}
+.bot .bubble p {
+  margin: 0 0 8px 0;
+}
+.bot .bubble p:last-child {
+  margin-bottom: 0;
+}
+.bot .bubble ul {
+  margin: 8px 0;
+  padding-left: 20px;
+  list-style-type: disc;
+}
+.bot .bubble li {
+  margin: 4px 0;
+  line-height: 1.4;
+}
+.role { font-size: 12px; color: var(--muted); }
+
+.chat-input { display: flex; gap: 10px; margin-top: 12px; }
+.chat-input input {
+  flex: 1;
+  background: #0e1830;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 12px 14px;
+  border-radius: 10px;
+  outline: none;
+}
+.chat-input input:focus { border-color: var(--accent); }
+.chat-input button {
+  background: linear-gradient(135deg, var(--accent-2), #22b8a6);
+  color: #041019;
+  border: none;
+  padding: 0 16px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.chat-input button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.hint { color: var(--muted); font-size: 12px; margin: 8px 4px 0; }
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 18px 0;
+  color: var(--muted);
+}
+
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 4px 0;
+}
+.chip {
+  background: #0f1a2f;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 8px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 13px;
+  user-select: none;
+}
+.chip:hover { border-color: var(--accent); }
+
+.feedback-prompt {
+  background: #0f1a2f;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 12px 0;
+}
+.feedback-prompt p {
+  margin: 0 0 12px 0;
+  color: var(--text);
+}
+.feedback-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.feedback-btn {
+  background: #0e1830;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+.feedback-btn:hover {
+  border-color: var(--accent);
+  background: #121a2b;
+}
+#feedback-text {
+  width: 100%;
+  background: #0e1830;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  resize: vertical;
+  font-family: inherit;
+}
+#feedback-text:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+.submit-feedback-btn {
+  background: linear-gradient(135deg, var(--accent-2), #22b8a6);
+  color: #041019;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.submit-feedback-btn:hover {
+  opacity: 0.9;
+}
+

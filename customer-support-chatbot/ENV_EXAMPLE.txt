@@ -1,0 +1,14 @@
+# Copy to .env in this folder
+OPENAI_API_KEY=your_api_key_here
+# Pinecone configuration
+PINECONE_API_KEY=your_pinecone_api_key_here
+PINECONE_INDEX=your_index_name
+## Set to false to skip upserting KB to Pinecone on server start
+# PINECONE_UPSERT_ON_START=true
+
+# PORT=3000
+# CHAT_MODEL=gpt-4o-mini
+# EMBEDDING_MODEL=text-embedding-3-small
+# If your Pinecone index dimension is not 1536, set this to match
+# EMBEDDING_DIM=768
+
